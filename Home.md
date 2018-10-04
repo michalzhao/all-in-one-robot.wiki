@@ -1,3 +1,4 @@
 Welcome to the all-in-one-robot wiki!
 
-[ToDos](https://github.com/michalzhao/all-in-one-robot/wiki/ToDos)
+Step 1: setup goolge assistant with this tutorial:
+https://pimylifeup.com/raspberry-pi-google-assistant/
